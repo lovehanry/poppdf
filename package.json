@@ -1,0 +1,14 @@
+{
+  "name": "webhook-pdf",
+  "version": "1.0.0",
+  "description": "Adobe PDF Webhook for Telegram",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo Build completed",
+    "dev": "netlify dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@netlify/functions": "^2.0.0"
+  }
+}
